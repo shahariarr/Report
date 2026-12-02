@@ -6,7 +6,7 @@
   <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
   <meta http-equiv="Pragma" content="no-cache">
   <meta http-equiv="Expires" content="0">
-  <title>HKD International(CEPZ) Ltd_2000 kVA Substation(off load) - BPEL TV Showcase</title>
+  <title>Today Foreign guest inspection at our BPEL factory - BPEL TV Showcase</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
@@ -315,8 +315,8 @@
     
     <!-- 1. Dynamic Blurred Ambient Photo Backdrop Layers -->
     <div class="ambient-bg-layer" id="ambient-layer">
-      <div class="ambient-bg active" id="bg-a" style="background-image: url('images/bpel_photo_01.jpg');"></div>
-      <div class="ambient-bg" id="bg-b" style="background-image: url('images/bpel_photo_02.jpg');"></div>
+      <div class="ambient-bg active" id="bg-a" style="background-image: url(&quot;img/WhatsApp%20Image%202026-12-02%20at%2012.52.13%20PM.jpeg&quot;);"></div>
+      <div class="ambient-bg" id="bg-b" style="background-image: url(&quot;img/WhatsApp%20Image%202026-12-02%20at%2012.52.13%20PM%20(1).jpeg&quot;);"></div>
     </div>
 
     <!-- 2. Studio Vignette Overlay -->
@@ -332,12 +332,11 @@
           <img src="images/bpel_logo.png" alt="BPEL Logo" class="brand-logo">
         </div>
         <div class="main-title">
-          <span>HKD International (CEPZ) Ltd.</span>
-          <span class="sub-spec">2000 kVA Substation (Off-Load)</span>
+          <span>Today Foreign guest inspection at our BPEL factory</span>
         </div>
       </div>
       <div class="header-right">
-        <span class="slide-counter" id="slide-counter">01 / 10</span>
+        <span class="slide-counter" id="slide-counter">01 / 04</span>
       </div>
     </header>
 
@@ -345,12 +344,12 @@
     <main class="showcase-stage" id="showcase">
       <!-- Slide A -->
       <div class="slide" id="slide-a">
-        <img id="img-a" src="images/bpel_photo_01.jpg" alt="HKD International 2000 kVA Substation">
+        <img id="img-a" src="img/WhatsApp Image 2026-12-02 at 12.52.13 PM.jpeg" alt="Today Foreign guest inspection at our BPEL factory">
       </div>
 
       <!-- Slide B (Standby Slide for seamless transition) -->
       <div class="slide" id="slide-b">
-        <img id="img-b" src="images/bpel_photo_02.jpg" alt="HKD International 2000 kVA Substation">
+        <img id="img-b" src="img/WhatsApp Image 2026-12-02 at 12.52.13 PM (1).jpeg" alt="Today Foreign guest inspection at our BPEL factory">
       </div>
     </main>
 
@@ -367,18 +366,12 @@
 
   <script>
     (function () {
-      // 10 Photos of HKD International(CEPZ) Ltd 2000 kVA Substation
+      // 4 Photos of Today Foreign guest inspection at our BPEL factory
       const imageList = [
-        "images/bpel_photo_01.jpg",
-        "images/bpel_photo_02.jpg",
-        "images/bpel_photo_03.jpg",
-        "images/bpel_photo_04.jpg",
-        "images/bpel_photo_05.jpg",
-        "images/bpel_photo_06.jpg",
-        "images/bpel_photo_07.jpg",
-        "images/bpel_photo_08.jpg",
-        "images/bpel_photo_09.jpg",
-        "images/bpel_photo_10.jpg"
+        "img/WhatsApp Image 2026-12-02 at 12.52.13 PM.jpeg",
+        "img/WhatsApp Image 2026-12-02 at 12.52.13 PM (1).jpeg",
+        "img/WhatsApp Image 2026-12-02 at 12.52.14 PM.jpeg",
+        "img/WhatsApp Image 2026-12-02 at 12.52.14 PM (1).jpeg"
       ];
 
       // Preload images into memory
@@ -449,7 +442,7 @@
 
         // Prepare incoming foreground image & ambient background
         nextImg.src = imageList[nextIndex];
-        nextBg.style.backgroundImage = `url('${imageList[nextIndex]}')`;
+        nextBg.style.backgroundImage = `url("${encodeURI(imageList[nextIndex])}")`;
 
         // Cross-fade ambient background synchronously
         currentBg.classList.remove('active');
